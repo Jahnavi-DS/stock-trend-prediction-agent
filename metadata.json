@@ -1,0 +1,39 @@
+{
+  "best_model": "SVM",
+  "test_accuracy": 0.5708333333333333,
+  "all_results": {
+    "LogisticRegression": 0.5375,
+    "RandomForest": 0.5458333333333333,
+    "XGBoost": 0.4708333333333333,
+    "SVM": 0.5708333333333333
+  },
+  "feature_cols": [
+    "SMA_10",
+    "SMA_20",
+    "EMA_10",
+    "EMA_20",
+    "MACD",
+    "MACD_signal",
+    "MACD_diff",
+    "RSI_14",
+    "Stoch_K",
+    "Stoch_D",
+    "ROC_10",
+    "BB_high",
+    "BB_low",
+    "BB_width",
+    "ATR_14",
+    "Volume_change",
+    "Volume_SMA_10",
+    "Daily_return",
+    "High_Low_pct",
+    "Close_Open_pct",
+    "Close_to_SMA20",
+    "Return_lag_1",
+    "Return_lag_2",
+    "Return_lag_3",
+    "Return_lag_5"
+  ],
+  "train_rows": 960,
+  "test_rows": 240
+}
